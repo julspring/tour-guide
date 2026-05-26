@@ -1,0 +1,384 @@
+{
+  "country": "Sierra Leone",
+  "center": [8.5, -11.5],
+  "defaultZoom": 8,
+  "districts": [
+    {
+      "id": "western-urban",
+      "name": "Western Area Urban",
+      "region": "Western Area",
+      "capital": "Freetown",
+      "summary": "Coastal peninsula including the capital and largest port.",
+      "color": "#0284c7",
+      "polygon": [
+        [-13.45, 8.35],
+        [-12.95, 8.35],
+        [-12.95, 8.65],
+        [-13.45, 8.65],
+        [-13.45, 8.35]
+      ]
+    },
+    {
+      "id": "western-rural",
+      "name": "Western Area Rural",
+      "region": "Western Area",
+      "capital": "Waterloo",
+      "summary": "Hinterland east of Freetown Peninsula.",
+      "color": "#0369a1",
+      "polygon": [
+        [-13.15, 8.25],
+        [-12.65, 8.25],
+        [-12.65, 8.55],
+        [-13.15, 8.55],
+        [-13.15, 8.25]
+      ]
+    },
+    {
+      "id": "bo",
+      "name": "Bo",
+      "region": "Southern Province",
+      "capital": "Bo",
+      "summary": "Second-largest city and education hub of the south.",
+      "color": "#059669",
+      "polygon": [
+        [-12.05, 7.75],
+        [-11.55, 7.75],
+        [-11.55, 8.15],
+        [-12.05, 8.15],
+        [-12.05, 7.75]
+      ]
+    },
+    {
+      "id": "bonthe",
+      "name": "Bonthe",
+      "region": "Southern Province",
+      "capital": "Bonthe",
+      "summary": "Sherbro Island and southern coastal fishing communities.",
+      "color": "#047857",
+      "polygon": [
+        [-12.85, 7.25],
+        [-12.15, 7.25],
+        [-12.15, 7.75],
+        [-12.85, 7.75],
+        [-12.85, 7.25]
+      ]
+    },
+    {
+      "id": "moyamba",
+      "name": "Moyamba",
+      "region": "Southern Province",
+      "capital": "Moyamba",
+      "summary": "Agricultural district between Freetown and the south.",
+      "color": "#10b981",
+      "polygon": [
+        [-12.75, 8.0],
+        [-12.15, 8.0],
+        [-12.15, 8.45],
+        [-12.75, 8.45],
+        [-12.75, 8.0]
+      ]
+    },
+    {
+      "id": "pujehun",
+      "name": "Pujehun",
+      "region": "Southern Province",
+      "capital": "Pujehun",
+      "summary": "Southeastern border district near Liberia.",
+      "color": "#34d399",
+      "polygon": [
+        [-12.05, 7.25],
+        [-11.45, 7.25],
+        [-11.45, 7.75],
+        [-12.05, 7.75],
+        [-12.05, 7.25]
+      ]
+    },
+    {
+      "id": "kenema",
+      "name": "Kenema",
+      "region": "Eastern Province",
+      "capital": "Kenema",
+      "summary": "Commercial center of the east with diamond trade history.",
+      "color": "#d97706",
+      "polygon": [
+        [-11.45, 7.55],
+        [-10.85, 7.55],
+        [-10.85, 8.15],
+        [-11.45, 8.15],
+        [-11.45, 7.55]
+      ]
+    },
+    {
+      "id": "kailahun",
+      "name": "Kailahun",
+      "region": "Eastern Province",
+      "capital": "Kailahun",
+      "summary": "Eastern border district toward Guinea.",
+      "color": "#f59e0b",
+      "polygon": [
+        [-10.95, 7.75],
+        [-10.35, 7.75],
+        [-10.35, 8.45],
+        [-10.95, 8.45],
+        [-10.95, 7.75]
+      ]
+    },
+    {
+      "id": "kono",
+      "name": "Kono",
+      "region": "Eastern Province",
+      "capital": "Koidu",
+      "summary": "Diamond-mining highlands in the east.",
+      "color": "#b45309",
+      "polygon": [
+        [-11.35, 8.35],
+        [-10.75, 8.35],
+        [-10.75, 8.95],
+        [-11.35, 8.95],
+        [-11.35, 8.35]
+      ]
+    },
+    {
+      "id": "bombali",
+      "name": "Bombali",
+      "region": "Northern Province",
+      "capital": "Makeni",
+      "summary": "Northern agricultural heartland and trade routes.",
+      "color": "#7c3aed",
+      "polygon": [
+        [-12.35, 8.65],
+        [-11.75, 8.65],
+        [-11.75, 9.25],
+        [-12.35, 9.25],
+        [-12.35, 8.65]
+      ]
+    },
+    {
+      "id": "tonkolili",
+      "name": "Tonkolili",
+      "region": "Northern Province",
+      "capital": "Magburaka",
+      "summary": "Central-north district with iron ore and farming.",
+      "color": "#6d28d9",
+      "polygon": [
+        [-12.15, 8.35],
+        [-11.45, 8.35],
+        [-11.45, 8.95],
+        [-12.15, 8.95],
+        [-12.15, 8.35]
+      ]
+    },
+    {
+      "id": "port-loko",
+      "name": "Port Loko",
+      "region": "North West Province",
+      "capital": "Port Loko",
+      "summary": "Coastal north with riverine communities.",
+      "color": "#9333ea",
+      "polygon": [
+        [-13.05, 8.55],
+        [-12.45, 8.55],
+        [-12.45, 9.05],
+        [-13.05, 9.05],
+        [-13.05, 8.55]
+      ]
+    },
+    {
+      "id": "kambia",
+      "name": "Kambia",
+      "region": "North West Province",
+      "capital": "Kambia",
+      "summary": "Northwestern border district facing Guinea.",
+      "color": "#a855f7",
+      "polygon": [
+        [-13.05, 9.0],
+        [-12.45, 9.0],
+        [-12.45, 9.55],
+        [-13.05, 9.55],
+        [-13.05, 9.0]
+      ]
+    },
+    {
+      "id": "karene",
+      "name": "Karene",
+      "region": "North West Province",
+      "capital": "Kamakwie",
+      "summary": "Newer northwest district created in 2017.",
+      "color": "#c084fc",
+      "polygon": [
+        [-12.85, 8.65],
+        [-12.25, 8.65],
+        [-12.25, 9.15],
+        [-12.85, 9.15],
+        [-12.85, 8.65]
+      ]
+    },
+    {
+      "id": "koinadugu",
+      "name": "Koinadugu",
+      "region": "Northern Province",
+      "capital": "Kabala",
+      "summary": "Mountainous north with cool highland climate.",
+      "color": "#5b21b6",
+      "polygon": [
+        [-11.95, 9.15],
+        [-11.15, 9.15],
+        [-11.15, 9.85],
+        [-11.95, 9.85],
+        [-11.95, 9.15]
+      ]
+    },
+    {
+      "id": "falaba",
+      "name": "Falaba",
+      "region": "Northern Province",
+      "capital": "Bendugu",
+      "summary": "Northeastern district bordering Guinea.",
+      "color": "#4c1d95",
+      "polygon": [
+        [-11.35, 9.15],
+        [-10.55, 9.15],
+        [-10.55, 9.75],
+        [-11.35, 9.75],
+        [-11.35, 9.15]
+      ]
+    }
+  ],
+  "cities": [
+    {
+      "id": "freetown",
+      "name": "Freetown",
+      "districtId": "western-urban",
+      "type": "capital",
+      "population": 1050000,
+      "coordinates": [8.484, -13.234],
+      "description": "National capital and largest city on the Atlantic peninsula."
+    },
+    {
+      "id": "waterloo",
+      "name": "Waterloo",
+      "districtId": "western-rural",
+      "type": "city",
+      "population": 55000,
+      "coordinates": [8.338, -13.071],
+      "description": "Major town in the Western Area Rural district."
+    },
+    {
+      "id": "bo-city",
+      "name": "Bo",
+      "districtId": "bo",
+      "type": "city",
+      "population": 200000,
+      "coordinates": [7.965, -11.738],
+      "description": "Second city and southern commercial center."
+    },
+    {
+      "id": "kenema-city",
+      "name": "Kenema",
+      "districtId": "kenema",
+      "type": "city",
+      "population": 190000,
+      "coordinates": [7.876, -11.187],
+      "description": "Eastern provincial hub and market town."
+    },
+    {
+      "id": "makeni",
+      "name": "Makeni",
+      "districtId": "bombali",
+      "type": "city",
+      "population": 125000,
+      "coordinates": [8.886, -12.044],
+      "description": "Largest city in the Northern Province."
+    },
+    {
+      "id": "koidu",
+      "name": "Koidu",
+      "districtId": "kono",
+      "type": "city",
+      "population": 110000,
+      "coordinates": [8.644, -10.971],
+      "description": "Diamond district capital in the Kono highlands."
+    },
+    {
+      "id": "port-loko-city",
+      "name": "Port Loko",
+      "districtId": "port-loko",
+      "type": "city",
+      "population": 45000,
+      "coordinates": [8.766, -12.787],
+      "description": "Historic port town on the Sierra Leone River estuary."
+    },
+    {
+      "id": "kambia-town",
+      "name": "Kambia",
+      "districtId": "kambia",
+      "type": "city",
+      "population": 40000,
+      "coordinates": [9.125, -12.918],
+      "description": "Border town facing Guinea in the northwest."
+    },
+    {
+      "id": "kabala",
+      "name": "Kabala",
+      "districtId": "koinadugu",
+      "type": "city",
+      "population": 35000,
+      "coordinates": [9.589, -11.552],
+      "description": "Highland market town and Koinadugu district seat."
+    },
+    {
+      "id": "bonthe-town",
+      "name": "Bonthe",
+      "districtId": "bonthe",
+      "type": "city",
+      "population": 10000,
+      "coordinates": [7.526, -12.505],
+      "description": "Island town and fishing port on Sherbro Island."
+    },
+    {
+      "id": "moyamba-town",
+      "name": "Moyamba",
+      "districtId": "moyamba",
+      "type": "town",
+      "population": 12000,
+      "coordinates": [8.158, -12.432],
+      "description": "District headquarters south of Freetown."
+    },
+    {
+      "id": "magburaka",
+      "name": "Magburaka",
+      "districtId": "tonkolili",
+      "type": "town",
+      "population": 25000,
+      "coordinates": [8.723, -11.948],
+      "description": "Tonkolili district capital on the Rokel River."
+    },
+    {
+      "id": "kailahun-town",
+      "name": "Kailahun",
+      "districtId": "kailahun",
+      "type": "town",
+      "population": 20000,
+      "coordinates": [8.279, -10.573],
+      "description": "Eastern border town near Guinea."
+    },
+    {
+      "id": "pujehun-town",
+      "name": "Pujehun",
+      "districtId": "pujehun",
+      "type": "town",
+      "population": 18000,
+      "coordinates": [7.358, -11.72],
+      "description": "Southern district seat near the Liberian border."
+    },
+    {
+      "id": "lunsar",
+      "name": "Lunsar",
+      "districtId": "port-loko",
+      "type": "town",
+      "population": 35000,
+      "coordinates": [8.684, -12.534],
+      "description": "Mining and trading town in Port Loko district."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "countryCode": "SL",
+  "aliases": [
+    "sierra leone",
+    "sle",
+    "sl",
+    "republic of sierra leone",
+    "🇸🇱"
+  ],
+  "country": {
+    "commonName": "Sierra Leone",
+    "officialName": "Republic of Sierra Leone",
+    "flagSvg": "https://flagcdn.com/sl.svg",
+    "capital": "Freetown",
+    "population": 9077691,
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "languages": ["English"],
+    "currencies": [{ "name": "Leone", "symbol": "Le" }],
+    "latitude": 8.5,
+    "longitude": -11.5,
+    "demonym": "Sierra Leonean"
+  },
+  "meals": [
+    {
+      "idMeal": "sl-001",
+      "strMeal": "Cassava Leaves (Plasas)",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/lqshrh1779648160.jpg",
+      "description": "Slow-cooked cassava leaves with palm oil, fish or meat, and spices — a everyday staple across Sierra Leone."
+    },
+    {
+      "idMeal": "sl-002",
+      "strMeal": "Groundnut Stew",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/sywrsu1511463066.jpg",
+      "description": "Rich peanut-based stew served with rice, often prepared for family gatherings and celebrations."
+    },
+    {
+      "idMeal": "sl-003",
+      "strMeal": "Jollof Rice",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/rlwcc51598734603.jpg",
+      "description": "Tomato-spiced rice dish shared across West Africa; a festival favorite at weddings and community events in Freetown."
+    },
+    {
+      "idMeal": "sl-004",
+      "strMeal": "Pepper Soup",
+      "strMealThumb": "https://images.unsplash.com/photo-1547592180-85f173990554?w=640&q=80",
+      "description": "Spicy, aromatic broth with fish or goat — popular street food and a comfort dish on rainy coastal evenings."
+    },
+    {
+      "idMeal": "sl-005",
+      "strMeal": "Fry Fry",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/thazgm1555350962.jpg",
+      "description": "Assorted fried bites — plantain, fish, or chicken — sold at roadside stalls from Lumley Beach to downtown markets."
+    },
+    {
+      "idMeal": "sl-006",
+      "strMeal": "Akara (Bean Fritters)",
+      "strMealThumb": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=640&q=80",
+      "description": "Crispy black-eyed pea fritters, often eaten for breakfast with bread or gari along the Freetown peninsula."
+    }
+  ],
+  "sources": ["restcountries.com", "manual-curation"],
+  "updatedAt": "2026-05-26"
+}

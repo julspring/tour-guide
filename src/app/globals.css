@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --background: #f3f4f6;
+  --foreground: #1f2937;
+}
+
+body {
+  background:
+    radial-gradient(1200px circle at top right, #eaffc4 0%, transparent 45%),
+    radial-gradient(900px circle at bottom left, #d1fae5 0%, transparent 35%),
+    var(--background);
+  color: var(--foreground);
+  font-family: "Inter Tight", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.leaflet-container {
+  font-family: inherit;
+  z-index: 0;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+}
